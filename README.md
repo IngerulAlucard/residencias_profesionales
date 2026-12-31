@@ -22,3 +22,9 @@ El prototipo es de consulta. Los clientes, licencias y transacciones se mantiene
 
 
 
+## Datos simulados, los datos reales fueron cambiados por temas de privacidad 
+
+
+## Link del sistema funcionando
+https://ingerulalucard.github.io/residencias_profesionales/
+
